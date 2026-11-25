@@ -1,0 +1,41 @@
+---
+title: "Triangulação de Nota"
+url: "https://app.hub.la/m/OJ4ClUM6oH77co1h3EzC/p/DGaMXUIT"
+date: 2026-11-24
+duration: "07:13"
+language: "pt"
+---
+
+## Transcrição
+
+[00:00] Fala pessoal, tudo bem? Quem tá falando aqui é o Gão Contador, parceiro do grande Pedrão, parceiro, sócio, amigo, praticamente irmão. Tô aqui hoje pra ensinar um pouco mais a vocês sobre um tema muito interessante, que é o tema de triangulação de notas cal. Todo mundo sabe, todo mundo na verdade quer saber de fato o que é isso, como é que faz isso na prática e eu tô aqui hoje pra ensinar justamente isso.
+
+[00:26] Bom, vamos lá. O nome... Como é que eu vou explicar isso? Bom, vamos lá. O nome triangulação de nota é justamente porque é uma operação triangular, ok? Então, é uma operação que vai envolver o seu fornecedor, você e o seu cliente, tá bom? Então, você vai comprar do seu fornecedor, então o seu fornecedor que tá aqui, ele vai emitir uma nota pra você que tá aqui, mas ele não vai mandar a mercadoria.
+
+[00:50] Ele vai emitir a nota de venda, que pra você é a nota de compra. E aí você vai avisar pra ele e fala... Pô, fornecedor, eu quero que entregue essa mercadoria lá no órgão para mim. Aí, o seu fornecedor vai emitir uma nota de simples remessa, que eu vou explicar mais para frente o que é, para o órgão, que é uma nota sem valor, não tem valor fiscal, é somente para ele transitar com a mercadoria. E aí, você emite uma nota para o órgão, que é a nota de venda, a ordem que a gente fala, tá bom?
+
+[01:15] Então, a operação triangular é essa operação que tem essas três pontas, por isso que é chamado de operação triangular. Pessoal, é uma grande verdade que a... maioria das empresas hoje em dia não faz mais triangulação de nota por conta de muitos golpes que tiveram em outros períodos, por conta de muitas vezes, por conta também de muitas vezes o pessoal que são os vendedores não ser, por conta também do pessoal que são os vendedores ali não se capacitarem a ponto de saber de fato como é que é feito uma nota fiscal, muito por conta também dos vendedores não saberem de...
+
+[01:52] fato o que é essa operação triangular e como ela é feita. Então eles têm muita dificuldade em passar para o próprio fiscal da empresa deles o que eles precisam fazer, tá bom? Então esses são grandes problemas que a gente tem que muitas vezes impedem de a empresa fazer a operação triangular, o que acaba que por praticidade ela acaba parando de fazer ou nunca fazendo.
+
+[02:15] Bom, uma dica que eu posso dar para vocês para conseguir essa operação triangular é o seguinte. Você não pedir, poxa, vocês fazem triangulação de nota? Evitar pedir dessa maneira, porque isso você assusta, geralmente a gente conversa com o vendedor e você assusta o vendedor. O vendedor vai falar, vixi, a operação é triangulação de nota? Cara, eu acho que a gente não faz, então já vou falar que não. Porque muitas vezes os vendedores são representantes, então eles não trabalham na empresa que eles estão vendendo, eles são autônomos ali por fora que vendem aqueles produtos.
+
+[02:41] Então isso acontece bastante. Então quando você for solicitar, você solicita, poxa, vocês fazem, eu vou comprar mercadoria com vocês, vocês conseguem... entregar direto no órgão pra mim, o órgão é diferente do meu estado, por exemplo. E aí, ele vai saber mais fácil o que ele precisa fazer pra que isso seja possível, entendeu? Então, desse jeito, costuma ser mais fácil. Não é certeza que vai fazer, muitas empresas não fazem, tá? A grande maioria das empresas não fazem e transportadoras também não, porque a transportadora também tem que topar pra ela poder fazer aquela operação triangular.
+
+[03:08] Ela que vai fazer, formar o triângulo na verdade, porque ela que vai movimentar os pontinhos, beleza? Vamos lá. O primeiro passo do triângulo é o fornecedor pra você. Seu fornecedor, qualquer mercadoria que você compra, é interessante que ela tenha nota fiscal. Você comprar sem nota fiscal pra você revender é crime, tá? Não pode estar tipificado no código penal, então você não pode fazer essa operação. Primeiro ponto então é o seu fornecedor emitir a nota de venda pra você, que é você comprando dele e aí pode ser uma nota normal, nota modelo 55, grande, né? A nota de revenda. Nela não precisa ter nada muito específico, tá bom? Só precisa ser uma nota aí que comprove a entrada.
+
+[03:44] da mercadoria na sua empresa, beleza? Essa daí é a mais fácil, todas as empresas fazem, se você comprar hoje, em qualquer lugar vai chegar na Notas Call, eles vão mandar direto para o seu endereço beleza, tranquilo. A segunda ponta, que é a ponta de você encaminhar para o órgão você emitir a nota para o órgão, já é um pouco mais complexo, e para a MEI, hoje em dia não tem mais como fazer, o governo federal tirou dos MEIs essa possibilidade de fazer, de emitir essa nota, então para a MEI, muitas vezes a gente consegue fazer, mesmo com nota normal de venda, tá bom? Então, com o CFOP 5102, se for dentro do mesmo estado, ou 6102, se for fora do estado, tá bom?
+
+[04:21] Mas para as empresas que não são, se eu não me engano, a nota que você vai emitir para o órgão, ela vai ser com o CFOP 5120 ou 6120, que é a famosa venda à ordem, tá? A operação triangular, ela também é chamada de operação à ordem, tá? Por quê? Porque você vende... mercadoria ali e você ordena que o seu fornecedor entregue lá no seu cliente, tá bom?
+
+[04:48] Então é conhecido também como venda à ordem. Bom, você emitindo essa nota para o seu fornecedor, você emitindo essa nota para o seu cliente, essa nota de venda à ordem, ela vai integrar a nota do seu fornecedor que o seu fornecedor vai emitir para o órgão. Então beleza, a gente já sabe que a gente precisa de uma nota do nosso fornecedor para a gente.
+
+[05:08] pra gente da entrada a gente precisa da nota nossa pro órgão de venda a ordem e aí pra fechar o triângulo a gente precisa de uma nota e de simples remessa tá bom o nome é um pouco complexo mas nada mais é do que eu simplesmente vou pegar a mercadoria e entregar ela o seu fornecedor vai emitir essa nota de simples remessa que quer dizer exatamente isso essa mercadoria aqui eu vendi ela tem mais nada a ver com ela só vou entregar porque o rapaz me pediu ponto perfeito essa nota de simples remessa ela é bem Essa nota de simples remessa é um pouco mais complexa.
+
+[05:39] Nessa nota de simples remessa, você tem que referenciar, que seria fazer referência e incluir os dados da sua nota fiscal de venda. Então, vai meio que uma cópia da sua nota fiscal de venda lá nessa nota fiscal de simples remessa. Então, quando o seu fornecedor chegar no órgão que ele for entregar a nota para o órgão, vai estar lá a nota dele de simples remessa, mas vai ter uma cópia da sua nota junto.
+
+[06:00] Então, aí perde-se a necessidade de você encaminhar por e-mail. Recomendo também que mande por e-mail o prêmio. dá qualquer problema porque documento físico em órgão sem protocolo costuma dar problema então a gente já manda também por e-mail para evitar qualquer coisa desse tipo tá bom mas nada mais é do que isso seu fornecedor que vai emitir duas notas ele vai emitir uma nota pra você e vai emitir uma nota de simples remessa por órgão você vai emitir uma nota para o órgão uma nota de venda ali a ordem e a nota de simples remessa do seu fornecedor tem que ter uma cópia da sua nota para poder referenciar a triangulação de nota nada mais é do que é isso tá bom hoje em dia igual Eu falei a verdade, muitas empresas não trabalham mais, as grandes empresas geralmente não trabalham mais,
+
+[06:38] mas você explicando de uma ou outra maneira, às vezes eles conseguem fazer alguma coisa. Para fazer esse processo, você vai precisar que a transportadora compactue com tudo isso, tá bom? Então poucas transportadoras hoje fazem esse processo de triangulação de nota. Então você precisa saber, você precisa conseguir uma transportadora que vai fazer triangulação de nota.
+
+[06:58] Dica, transportadoras menores geralmente vão... fazer as maiores as maiores elas não precisam disso para ter clientes então elas acabam não fazendo para evitar dor de cabeça pessoal então é isso se vocês ficarem alguma dúvida o grupo dos alunos está lá pode entrar em contato que a gente vai ajudar todo mundo
